@@ -121,9 +121,9 @@ Vamos moves o executavel do presto:
 - Esta será uma instalação de máquina única, portanto, a lista de nós mestre e escravos para o Hadoop será apenas localhost.
 
 * $ sudo vi /opt/hadoop/etc/hadoop/master
-localhost
+* localhost
 * $ sudo vi /opt/hadoop/etc/hadoop/slaves
-localhost
+* localhost
 
 * $ sudo vi /opt/hadoop/etc/hadoop/core-site.xml
 
